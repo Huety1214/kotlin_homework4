@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Lab14</string>
+    <string name="location_denied">未授權定位，僅顯示地圖</string>
+</resources>
